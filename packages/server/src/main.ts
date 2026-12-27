@@ -4,7 +4,7 @@ import { KlaxonRoom } from "./rooms/KlaxonRoom";
 import { randomTechnobabble } from "@klaxon/shared";
 import { topCrews } from "./leaderboard";
 
-const port = parseInt(process.env.PORT, 10) || 2567;
+const port = parseInt(process.env.PORT ?? "", 10) || 2567;
 // Shown on /stats to check after a deploy which build and Node version run (no shell on Render free tier).
 const build = { node: process.version, commit: (process.env.RENDER_GIT_COMMIT || "local").slice(0, 7) };
 
