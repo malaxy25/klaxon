@@ -8,10 +8,10 @@ Legende: **Prio** hoch/mittel/niedrig, **Aufwand** S/M/L.
 
 ## Stand (27.12.2026)
 
-- **Aktuell v0.10.2 (23.11.2026):** Globales Leaderboard (P9) live, Startbildschirm-Rangliste, Namenfilter,
+- **Funktionsstand v0.10.2 (23.11.2026):** Globales Leaderboard (P9) live, Startbildschirm-Rangliste, Namenfilter,
   Statistik/Feedback in Neon, Sternenfeld hinter dem ganzen Spiel. Seither keine neuen Funktionen.
-- **27.12.2026:** Alle Sicherheitsluecken der Abhaengigkeiten geschlossen (`npm audit` = 0), Sammelpaket `colyseus` durch
-  `@colyseus/core` + `@colyseus/ws-transport` ersetzt, TypeScript 7 (P8 erledigt), Dependabot-Warnungen eingeschaltet.
+- **Aktuell v0.10.5 (27.12.2026):** Alle Sicherheitsluecken der Abhaengigkeiten geschlossen (`npm audit` = 0), Sammelpaket `colyseus` durch
+  `@colyseus/core` + `@colyseus/ws-transport` ersetzt, TypeScript 7 mit strenger Pruefung (P8 erledigt), Dependabot-Warnungen eingeschaltet.
 - **Naechster Schritt:** mit Andrea festlegen (offene Punkte unten nach Prio, z. B. Admin-Seite P9).
 - **Offene Fragen an Andrea:** keine
 - **Voraussetzungen / Startcheck:** vor Deploy `/stats` pruefen (niemand spielt). Push loest ein Release aus.
