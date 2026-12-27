@@ -1,9 +1,11 @@
 {
   "compilerOptions": {
+    "rootDir": "./src",
+    "types": ["node"],
     "outDir": "./dist",
     "target": "ESNext",
-    "module": "CommonJS",
-    "moduleResolution": "node",
+    "module": "node20",
+    "moduleResolution": "node16",
     "strict": true,
     "allowJs": true,
     "strictNullChecks": false,

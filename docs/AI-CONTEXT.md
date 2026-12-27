@@ -23,7 +23,7 @@ unter Zeitdruck aus. Eigenstaendiger Klon, kein Original-Code.
   (`store.svelte.ts`) haelt Zustand + Colyseus-Verbindung + Web-Audio.
 
 ## Tech-Stack (gepinnt via package-lock.json)
-Colyseus 0.18 (core 0.18.x, schema 5.x, sdk 0.18.x), Svelte 5, Vite 8, TypeScript 5,
+Colyseus 0.18 (core 0.18.x, schema 5.x, sdk 0.18.x), Svelte 5, Vite 8, TypeScript 7,
 qrcode. Node im Container: siehe Dockerfile (`FROM node:26-alpine`). Genaue Versionen
 und Update-Anleitung: `docs/MAINTENANCE.md`.
 

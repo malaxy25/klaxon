@@ -1,4 +1,4 @@
-import { defineServer, defineRoom, matchMaker } from "colyseus";
+import { defineServer, defineRoom, matchMaker } from "@colyseus/core";
 import { MyRoom } from "./rooms/MyRoom";
 import { KlaxonRoom } from "./rooms/KlaxonRoom";
 import { randomTechnobabble } from "@klaxon/shared";

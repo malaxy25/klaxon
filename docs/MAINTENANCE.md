@@ -52,9 +52,10 @@ npm audit fix       # sichere Fixes automatisch
   Render-Deploy-Log-Ausgabe im Auge behalten.
 
 ## Aktuelle gepinnte Kernversionen (Stand dieses Release)
-- colyseus 0.18.6, @colyseus/core 0.18.14, @colyseus/schema 5.0.33, @colyseus/sdk 0.18.2
-- svelte 5.57.1, vite 8.3.0, typescript 5.9.3, qrcode 1.5.4
-- Node im Container: 24 (alpine)
+- @colyseus/core 0.18.31, @colyseus/ws-transport 0.18.5, @colyseus/schema 5.0.53, @colyseus/sdk 0.18.11
+- svelte 5.63.0, vite 8.4.6, typescript 7.1.2, qrcode 1.5.4
+- Node im Container: 26 (alpine)
+- **Nicht** das Sammelpaket `colyseus` installieren: es zieht auth, monitor und playground mit (ungenutzt, mit offenen Luecken).
 
 ## Deploy & Verifikation
 - Push auf `main` -> beide Render-Dienste deployen automatisch (Server aus Dockerfile,

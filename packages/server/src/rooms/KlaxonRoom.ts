@@ -1,4 +1,4 @@
-import { Room, Client, matchMaker } from "colyseus";
+import { Room, Client, matchMaker } from "@colyseus/core";
 import { Schema, MapSchema, ArraySchema, type } from "@colyseus/schema";
 import { KlaxonGame, GameEvent } from "@klaxon/shared";
 import { postStat } from "../stats";

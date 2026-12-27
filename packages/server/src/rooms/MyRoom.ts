@@ -1,4 +1,4 @@
-import { Room, Client } from "colyseus";
+import { Room, Client } from "@colyseus/core";
 import { MyState, Player } from "./MyState";
 
 export class MyRoom extends Room {

@@ -6,11 +6,12 @@ verfeinern ihn. Erledigtes steht in den [Releases](https://github.com/malaxy25/k
 
 Legende: **Prio** hoch/mittel/niedrig, **Aufwand** S/M/L.
 
-## Stand (05.12.2026)
+## Stand (27.12.2026)
 
 - **Aktuell v0.10.2 (23.11.2026):** Globales Leaderboard (P9) live, Startbildschirm-Rangliste, Namenfilter,
-  Statistik/Feedback in Neon, Sternenfeld hinter dem ganzen Spiel. Seither keine Code-Aenderungen.
-- **Offen:** Dependabot-PR #8 (npm minor/patch, CI gruen) wartet auf Merge.
+  Statistik/Feedback in Neon, Sternenfeld hinter dem ganzen Spiel. Seither keine neuen Funktionen.
+- **27.12.2026:** Alle Sicherheitsluecken der Abhaengigkeiten geschlossen (`npm audit` = 0), Sammelpaket `colyseus` durch
+  `@colyseus/core` + `@colyseus/ws-transport` ersetzt, TypeScript 7 (P8 erledigt), Dependabot-Warnungen eingeschaltet.
 - **Naechster Schritt:** mit Andrea festlegen (offene Punkte unten nach Prio, z. B. Admin-Seite P9).
 - **Offene Fragen an Andrea:** keine
 - **Voraussetzungen / Startcheck:** vor Deploy `/stats` pruefen (niemand spielt). Push loest ein Release aus.
@@ -92,10 +93,6 @@ gesperrte Namen erscheinen als «Anonymous»), Startbildschirm «Top crews this 
 (`events`, `feedback`), Sheet-Daten importiert, Webhooks laufen parallel (siehe `docs/STATS.md`).
 
 **Offen:** Admin-Seite (Vorschlag im Chat 23.11.); Sheet-Webhooks abschalten, wenn Neon passt.
-
-### P8 — TypeScript 7   (Prio: niedrig, Aufwand: M, blockiert)
-TS 7 (Go-native) ist da, aber Svelte/Vite-Tooling braucht die TS-API (ab 7.1). Per
-Dependabot-Ignore zurueckgestellt; nachziehen, sobald die Tools TS7 unterstuetzen.
 
 ---
 
