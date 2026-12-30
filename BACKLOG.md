@@ -12,7 +12,7 @@ Legende: **Prio** hoch/mittel/niedrig, **Aufwand** S/M/L.
   Statistik/Feedback in Neon, Sternenfeld hinter dem ganzen Spiel. Seither keine neuen Funktionen.
 - **Aktuell v0.10.5 (27.12.2026):** Alle Sicherheitsluecken der Abhaengigkeiten geschlossen (`npm audit` = 0), Sammelpaket `colyseus` durch
   `@colyseus/core` + `@colyseus/ws-transport` ersetzt, TypeScript 7 mit strenger Pruefung (P8 erledigt), Dependabot-Warnungen eingeschaltet.
-- **Naechster Schritt:** mit Andrea festlegen (offene Punkte unten nach Prio, z. B. Admin-Seite P9).
+- **Naechster Schritt:** mit Andrea festlegen (offene Punkte unten nach Prio).
 - **Offene Fragen an Andrea:** keine
 - **Voraussetzungen / Startcheck:** vor Deploy `/stats` pruefen (niemand spielt). Push loest ein Release aus.
 
@@ -92,7 +92,7 @@ gesperrte Namen erscheinen als «Anonymous»), Startbildschirm «Top crews this 
 (`GET /leaderboard`, 5 Min. Cache gegen Neon-Compute). Usage/Devices/Feedback zusaetzlich in Neon
 (`events`, `feedback`), Sheet-Daten importiert, Webhooks laufen parallel (siehe `docs/STATS.md`).
 
-**Offen:** Admin-Seite (Vorschlag im Chat 23.11.); Sheet-Webhooks abschalten, wenn Neon passt.
+**Offen:** Sheet-Webhooks abschalten, wenn Neon passt. Admin-Seite verworfen (Andrea, 30.12.2026: braucht es nicht).
 
 ---
 
